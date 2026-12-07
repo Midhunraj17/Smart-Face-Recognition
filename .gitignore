@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Face recognition data
+dataset/
+datasets/
+face_data/
+face_images/
+embeddings/
+registered_faces/
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model weights - download separately
+ai-services/models/adaface/ir50.onnx
+ai-services/models/adaface/ir50_exported.onnx
